@@ -1,0 +1,5 @@
+C:\Users\tiven\source\repos\Amarillo.Infrastructure\obj\Debug\net8.0\Amarillo.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\tiven\source\repos\Amarillo.Infrastructure\obj\Debug\net8.0\Amarillo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiven\source\repos\Amarillo.Infrastructure\obj\Debug\net8.0\Amarillo.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\tiven\source\repos\Amarillo.Infrastructure\obj\Debug\net8.0\Amarillo.Infrastructure.AssemblyInfo.cs
+C:\Users\tiven\source\repos\Amarillo.Infrastructure\obj\Debug\net8.0\Amarillo.Infrastructure.csproj.CoreCompileInputs.cache

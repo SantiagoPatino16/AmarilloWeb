@@ -1,0 +1,15 @@
+C:\Users\tiven\source\repos\Amarillo.Application\bin\Debug\net8.0\Amarillo.Application.deps.json
+C:\Users\tiven\source\repos\Amarillo.Application\bin\Debug\net8.0\Amarillo.Application.dll
+C:\Users\tiven\source\repos\Amarillo.Application\bin\Debug\net8.0\Amarillo.Application.pdb
+C:\Users\tiven\source\repos\Amarillo.Application\bin\Debug\net8.0\Amarillo.Domain.dll
+C:\Users\tiven\source\repos\Amarillo.Application\bin\Debug\net8.0\Amarillo.Domain.pdb
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.csproj.AssemblyReference.cache
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.AssemblyInfoInputs.cache
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.AssemblyInfo.cs
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.csproj.CoreCompileInputs.cache
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.4AD5ECC8.Up2Date
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.dll
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\refint\Amarillo.Application.dll
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\Amarillo.Application.pdb
+C:\Users\tiven\source\repos\Amarillo.Application\obj\Debug\net8.0\ref\Amarillo.Application.dll

@@ -1,0 +1,8 @@
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.csproj.AssemblyReference.cache
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.AssemblyInfoInputs.cache
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.AssemblyInfo.cs
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.csproj.CoreCompileInputs.cache
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.RazorAssemblyInfo.cache
+C:\Users\tiven\source\repos\Amarillo.web\obj\Debug\net8.0\Amarillo.web.RazorAssemblyInfo.cs

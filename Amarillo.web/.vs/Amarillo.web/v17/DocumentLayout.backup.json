@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tiven\\source\\repos\\Amarillo.web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9244E2E7-3A84-4F29-B549-781A0AC0FF15}|..\\Amarillo.tests\\Amarillo.tests.csproj|c:\\users\\tiven\\source\\repos\\amarillo.tests\\amarillo.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\amarillo.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\configurations\\detallepedidoconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\configurations\\clienteconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\configurations\\categoriaconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\entidades\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\amarillodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27D6D0E-1FCD-4147-9357-34FF3959B9A0}|Amarillo.web.csproj|c:\\users\\tiven\\source\\repos\\amarillo.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27D6D0E-1FCD-4147-9357-34FF3959B9A0}|Amarillo.web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\entidades\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\configurations\\pedidoconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\entidades\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C47CE4-E20C-485D-BA0E-5A6BC3EC6053}|..\\Amarillo.Domain\\Amarillo.Domain.csproj|c:\\users\\tiven\\source\\repos\\amarillo.domain\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5F8CC2E-E4CD-421D-B804-C2CDEB6E3A91}|..\\Amarillo.Infrastructure\\Amarillo.Infrastructure.csproj|c:\\users\\tiven\\source\\repos\\amarillo.infrastructure\\persistence\\configurations\\productoconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Amarillo.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Amarillo.Domain.csproj",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Amarillo.Domain.csproj",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Amarillo.Domain.csproj",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Amarillo.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T22:38:07.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Entidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:37:00.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriaConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\CategoriaConfig.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\CategoriaConfig.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\CategoriaConfig.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\CategoriaConfig.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T23:55:05.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductoConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\ProductoConfig.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\ProductoConfig.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\ProductoConfig.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\ProductoConfig.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwA8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:25:35.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetallePedidoConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\DetallePedidoConfig.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\DetallePedidoConfig.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\DetallePedidoConfig.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\DetallePedidoConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:55:39.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Amarillo.tests.csproj",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.tests\\Amarillo.tests.csproj",
+              "RelativeDocumentMoniker": "..\\Amarillo.tests\\Amarillo.tests.csproj",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.tests\\Amarillo.tests.csproj",
+              "RelativeToolTip": "..\\Amarillo.tests\\Amarillo.tests.csproj",
+              "ViewState": "AgIAAAQAAABgJJ1xEiUswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T23:15:15.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\ClienteConfig.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\ClienteConfig.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\ClienteConfig.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\ClienteConfig.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:40:27.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Pedido.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Entidades\\Pedido.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Pedido.cs",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Entidades\\Pedido.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:48:11.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\PedidoConfig.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\PedidoConfig.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\Configurations\\PedidoConfig.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\Configurations\\PedidoConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:49:13.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inventario.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Inventario.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Entidades\\Inventario.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Inventario.cs",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Entidades\\Inventario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T23:14:41.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Categoria.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Entidades\\Categoria.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\Categoria.cs",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Entidades\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T22:53:50.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.web\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.web\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T19:44:31.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AmarilloDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\AmarilloDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Infrastructure\\Persistence\\AmarilloDbContext.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Infrastructure\\Persistence\\AmarilloDbContext.cs",
+              "RelativeToolTip": "..\\Amarillo.Infrastructure\\Persistence\\AmarilloDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T14:29:14.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetallePedido.cs",
+              "DocumentMoniker": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\DetallePedido.cs",
+              "RelativeDocumentMoniker": "..\\Amarillo.Domain\\Entidades\\DetallePedido.cs",
+              "ToolTip": "C:\\Users\\tiven\\source\\repos\\Amarillo.Domain\\Entidades\\DetallePedido.cs",
+              "RelativeToolTip": "..\\Amarillo.Domain\\Entidades\\DetallePedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:53:21.537Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

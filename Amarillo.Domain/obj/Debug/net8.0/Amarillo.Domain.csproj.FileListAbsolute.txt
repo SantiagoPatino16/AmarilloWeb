@@ -1,0 +1,11 @@
+C:\Users\tiven\source\repos\Amarillo.Domain\bin\Debug\net8.0\Amarillo.Domain.deps.json
+C:\Users\tiven\source\repos\Amarillo.Domain\bin\Debug\net8.0\Amarillo.Domain.dll
+C:\Users\tiven\source\repos\Amarillo.Domain\bin\Debug\net8.0\Amarillo.Domain.pdb
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.AssemblyInfoInputs.cache
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.AssemblyInfo.cs
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.dll
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\refint\Amarillo.Domain.dll
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\Amarillo.Domain.pdb
+C:\Users\tiven\source\repos\Amarillo.Domain\obj\Debug\net8.0\ref\Amarillo.Domain.dll
